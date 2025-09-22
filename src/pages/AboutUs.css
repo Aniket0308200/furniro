@@ -1,0 +1,169 @@
+/* Basic Styling for About Us Page */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fcf8f3; /* Light background matching your Figma */
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Note: Header and Footer styles are typically in global CSS or separate components */
+/* I am including them here for completeness if you don't have global styles yet */
+.header {
+    background-color: #fff;
+    padding: 20px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.header .logo {
+    font-size: 2em;
+    font-weight: 700;
+    color: #b88e2f; /* Furniro brand color */
+    text-decoration: none;
+}
+
+.header nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.header nav a:hover {
+    color: #b88e2f;
+}
+
+.about-hero {
+    position: relative;
+    height: 400px; /* Adjust as needed */
+    /* IMAGE 1: About Us Hero Section Background */
+    /* Updated background URL to reference local asset */
+    background: url('../assets/about-Us-Bg1.jpg') no-repeat center center/cover; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.about-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4); /* Dark overlay for text readability */
+}
+
+.about-hero h1 {
+    font-size: 3.5em;
+    font-weight: 700;
+    margin: 0;
+    z-index: 1; /* Ensure text is above overlay */
+}
+
+.about-section {
+    background-color: #fff;
+    padding: 40px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.about-section h2 {
+    font-size: 2.5em;
+    color: #b88e2f;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.about-section h3 {
+    font-size: 1.8em;
+    color: #333;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.about-section p {
+    margin-bottom: 15px;
+    font-size: 1.05em;
+    line-height: 1.7;
+    color: #555;
+}
+
+.highlight {
+    font-weight: 600;
+    color: #b88e2f;
+}
+
+.call-to-action {
+    text-align: center;
+    margin-top: 50px;
+    padding: 30px;
+    background-color: #e0d8cc; /* Lighter background for CTA */
+    border-radius: 8px;
+}
+
+.call-to-action .btn {
+    margin: 30px 0px 20px 0px;
+    display: inline-block;
+    background-color: #b88e2f;
+    color: #fff;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.call-to-action .btn:hover {
+    background-color: #a07a21;
+}
+
+.footer {
+    background-color: #333;
+    color: #fff;
+    padding: 40px 0;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.footer .logo {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: #b88e2f;
+    text-decoration: none;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.footer nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #ccc;
+    transition: color 0.3s ease;
+}
+
+.footer nav a:hover {
+    color: #b88e2f;
+}
+
+.footer p {
+    margin-top: 20px;
+    font-size: 0.9em;
+    color: #aaa;
+}
